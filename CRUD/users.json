@@ -1,0 +1,25 @@
+{
+  "user@email.com": {
+    "name": "User 1",
+    "age": 27,
+    "email": "user@email.com"
+  },
+  "1796846302002": {
+    "name": "Ahmed",
+    "email": "ahmed@gmail.com",
+    "age": 22,
+    "id": "1796846302002"
+  },
+  "1796846746429": {
+    "id": "1796846746429",
+    "name": "Ali",
+    "age": 27,
+    "email": "user4@email.com"
+  },
+  "1796846833488": {
+    "id": "1796846833488",
+    "name": "Ahmed",
+    "age": 27,
+    "email": "user5@email.com"
+  }
+}
